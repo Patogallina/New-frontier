@@ -6,7 +6,7 @@
   "base_version": "1.0.0",
   "base_zip_url": "https://github.com/Patogallina/New-frontier/releases/download/v1.1.0/base.zip",
   "patch_version": "1.0.0",
-  "patch_zip_url": "https://github.com/Patogallina/New-frontier/releases/download/v1.1.0/patch_v1.zip",
+  "patch_zip_url": "https://github.com/Patogallina/New-frontier/releases/download/v1.1.0/patch_v1.1.zip",
   "cleanup_patterns": [
     "mods/saborchileno-*.jar"
   ],
