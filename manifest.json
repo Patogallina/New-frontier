@@ -10,7 +10,7 @@
   "cleanup_patterns": [
     "mods/corpse-*.jar",
     "mods/xaerominimap-*.jar",
-    "mods/xaerolib-*.jar"
+    "mods/xaerolib-*.jar",
     "mods/Upgrader-*.jar"
   ],
   "ram_gb": 5
