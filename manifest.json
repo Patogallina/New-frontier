@@ -5,7 +5,7 @@
   "neoforge_installer_url": "https://maven.neoforged.net/releases/net/neoforged/neoforge/21.1.267/neoforge-21.1.267-installer.jar",
   "base_version": "1.5.0",
   "base_zip_url": "https://github.com/Patogallina/New-frontier/releases/download/v1.5.0/base_final.zip",
-  "patch_version": "1.8.0",
+  "patch_version": "1.9.0",
   "patch_zip_url": "https://github.com/Patogallina/New-frontier/releases/download/v1.5.0/patch_v1.9.zip",
   "cleanup_patterns": [
     "mods/corpse-*.jar",
